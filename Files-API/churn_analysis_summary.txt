@@ -1,0 +1,188 @@
+
+==========================================================================================
+STREAMING SERVICE CHURN ANALYSIS - EXECUTIVE SUMMARY
+==========================================================================================
+
+OVERVIEW
+--------
+Dataset Size: 500 customers
+Overall Churn Rate: 38.60%
+Churned Customers: 193
+Retained Customers: 307
+
+==========================================================================================
+KEY FINDINGS: MAJOR DRIVERS OF CHURN
+==========================================================================================
+
+1. ENGAGEMENT METRICS (MOST CRITICAL DRIVERS)
+----------------------------------------------
+The analysis reveals that LOW ENGAGEMENT is the strongest predictor of churn:
+
+📊 TOTAL VIEWING HOURS (Top Driver - Importance: 0.2468)
+   • Churned customers: 66.6 hours/month (average)
+   • Retained customers: 83.2 hours/month (average)
+   • ⚠️ Churned customers watch 20% LESS than retained customers
+   • Statistical significance: p < 0.001 (highly significant)
+   
+📺 AVERAGE SESSION DURATION (2nd Driver - Importance: 0.1656)
+   • Churned customers: 49.4 minutes/session
+   • Retained customers: 57.8 minutes/session
+   • ⚠️ Churned customers have 14.4% SHORTER sessions
+   • Statistical significance: p < 0.001 (highly significant)
+
+🎬 NUMBER OF UNIQUE TITLES WATCHED (3rd Driver - Importance: 0.1612)
+   • Churned customers: 19.5 titles/month
+   • Retained customers: 23.7 titles/month
+   • ⚠️ Churned customers watch 18% FEWER unique titles
+   • Statistical significance: p < 0.001 (highly significant)
+
+🍿 BINGE-WATCHING SESSIONS (Importance: 0.0924)
+   • Churned customers: 6.2 sessions/month
+   • Retained customers: 7.7 sessions/month
+   • ⚠️ Churned customers binge-watch 19.7% LESS
+   • Statistical significance: p < 0.001 (highly significant)
+
+KEY INSIGHT: Customers with lower engagement across ALL metrics are at significantly
+higher risk of churning. Low viewing hours is the single strongest predictor.
+
+2. CUSTOMER SERVICE INTERACTIONS (CRITICAL WARNING SIGN)
+---------------------------------------------------------
+📞 CUSTOMER SERVICE INTERACTIONS (4th Driver - Importance: 0.1375)
+   • Churned customers: 3.2 interactions/year
+   • Retained customers: 2.5 interactions/year
+   • ⚠️ Churned customers contact support 27.7% MORE frequently
+   • Statistical significance: p < 0.001 (highly significant)
+   • Correlation with churn: +0.279 (positive correlation)
+
+KEY INSIGHT: Frequent customer service interactions are a RED FLAG for churn risk.
+This suggests underlying dissatisfaction or technical issues.
+
+3. SUBSCRIPTION TIER (Importance: 0.0406)
+-----------------------------------------
+Churn rates vary significantly by subscription tier:
+
+                  Total  Churned  Churn_Rate
+SubscriptionTier                            
+Basic               207       90       43.48
+Premium              83       20       24.10
+Standard            210       83       39.52
+
+KEY INSIGHTS:
+• Basic tier has HIGHEST churn rate (43.5%) - 4.9 points above average
+• Premium tier has LOWEST churn rate (24.1%) - 14.5 points below average
+• Basic tier customers are nearly 2x more likely to churn than Premium
+
+4. CONTENT PREFERENCE (TOP GENRE) (Importance: 0.1090)
+------------------------------------------------------
+Churn rates vary significantly by genre preference:
+
+             Total  Churned  Churn_Rate
+TopGenre                               
+Horror          44       23       52.27
+Thriller        29       14       48.28
+Action          74       33       44.59
+Romance         55       23       41.82
+SciFi           42       17       40.48
+Drama          102       36       35.29
+Comedy         100       33       33.00
+Documentary     54       14       25.93
+
+TOP 3 HIGHEST RISK GENRES:
+• Horror: 52.3% churn rate (13.7 points above average)
+• Thriller: 48.3% churn rate (9.7 points above average)
+• Action: 44.6% churn rate (6.0 points above average)
+
+TOP 3 LOWEST RISK GENRES:
+• Documentary: 25.9% churn rate (12.7 points below average)
+• Comedy: 33.0% churn rate (5.6 points below average)
+• Drama: 35.3% churn rate (3.3 points below average)
+
+KEY INSIGHT: Horror and Thriller fans show significantly higher churn rates,
+possibly indicating insufficient content variety in these genres.
+
+5. MONTHLY COST (Importance: 0.0468)
+------------------------------------
+💰 MONTHLY COST
+   • Churned customers: $11.18/month
+   • Retained customers: $12.11/month
+   • ⚠️ Churned customers pay 7.7% LESS on average
+   • Statistical significance: p < 0.01 (significant)
+
+KEY INSIGHT: Lower-paying customers (primarily Basic tier) have higher churn,
+though price is less important than engagement metrics.
+
+==========================================================================================
+ACTIONABLE RECOMMENDATIONS
+==========================================================================================
+
+🎯 HIGH PRIORITY ACTIONS:
+
+1. EARLY WARNING SYSTEM
+   • Monitor customers with <70 viewing hours/month
+   • Flag customers with <50-minute average session duration
+   • Alert when customers watch <20 unique titles/month
+   • Create automated engagement tracking dashboard
+
+2. PROACTIVE ENGAGEMENT CAMPAIGNS
+   • Target low-engagement users with personalized content recommendations
+   • Send "you might like" suggestions based on viewing history
+   • Create "coming soon" alerts for genres users prefer
+   • Implement "finish watching" reminders for incomplete series
+
+3. CUSTOMER SERVICE STRATEGY
+   • Immediate follow-up with customers after 3+ support contacts
+   • Root cause analysis of common support issues
+   • Implement satisfaction surveys after each interaction
+   • Create self-service resources to reduce friction
+
+4. CONTENT STRATEGY
+   • Expand Horror and Thriller catalogs to reduce churn in high-risk segments
+   • Analyze Documentary content strategy (lowest churn) for best practices
+   • Create genre-specific engagement campaigns
+   • Consider exclusive content for high-risk genre preferences
+
+5. SUBSCRIPTION TIER OPTIMIZATION
+   • Review Basic tier value proposition (43.5% churn)
+   • Consider incentives to upgrade Basic users to Standard/Premium
+   • Add features/content to Basic tier to improve perceived value
+   • Implement loyalty programs for long-term Basic subscribers
+
+6. BINGE-WATCHING ENCOURAGEMENT
+   • Promote series content to encourage binge-watching
+   • Create "marathon weekend" events
+   • Auto-play next episode features
+   • "Complete series" achievements/rewards
+
+==========================================================================================
+MODEL PERFORMANCE
+==========================================================================================
+
+Random Forest Classifier:
+• Training Accuracy: 74.75%
+• Testing Accuracy: 59.00%
+• Features Used: 8 behavioral and demographic variables
+
+The model shows moderate predictive power, with engagement metrics being
+the strongest predictors of churn behavior.
+
+==========================================================================================
+CONCLUSION
+==========================================================================================
+
+The analysis identifies CUSTOMER ENGAGEMENT as the primary driver of churn.
+Customers who churn watch less content, have shorter sessions, explore fewer
+titles, and require more customer support. The combination of these factors
+creates a clear profile of at-risk customers.
+
+Immediate action should focus on:
+1. Identifying and engaging low-usage customers before they churn
+2. Addressing root causes of customer service interactions
+3. Improving content offerings for high-risk genres (Horror, Thriller)
+4. Enhancing value proposition for Basic tier subscribers
+
+By proactively monitoring these key metrics and implementing targeted
+retention strategies, the streaming service can significantly reduce churn.
+
+==========================================================================================
+END OF REPORT
+==========================================================================================

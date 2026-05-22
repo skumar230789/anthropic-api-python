@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Marathon Training Meal Plan for Carbohydrate Loading\n**Athlete: 178cm, 68kg | No Restrictions**\n\n---\n\n## Daily Nutrition Targets\n- **Calories: 3,200 kcal**\n- **Protein: 102g** (1.5g per kg bodyweight)\n- **Carbs: 480g** (7.0g per kg bodyweight for carb-loading)\n- **Fat: 71g** (1.0g per kg bodyweight)\n\n---\n\n## MEAL PLAN\n\n### **BREAKFAST** | 6:30 AM\n- Oatmeal with water: 100g dry\n- Banana: 150g\n- Honey: 20g\n- Whole milk: 200ml\n- Berries (blueberries): 80g\n\n**Nutrition: 620 cal | 18g protein | 112g carbs | 8g fat**\n\n---\n\n### **MID-MORNING SNACK** | 9:00 AM\n- White bagel: 85g\n- Jam: 25g\n- Orange juice: 250ml\n\n**Nutrition: 380 cal | 8g protein | 85g carbs | 1g fat**\n\n---\n\n### **LUNCH** | 12:30 PM\n- Lean chicken breast: 150g\n- White rice (cooked): 300g\n- Olive oil: 8ml (for cooking)\n- Carrots: 120g\n- Salt, pepper, lemon\n\n**Nutrition: 720 cal | 38g protein | 95g carbs | 11g fat**\n\n---\n\n### **PRE-RUN SNACK** | 3:00 PM\n*(60-90 min before marathon training run)*\n- Energy bar (low fiber): 65g\n- Sports drink (6% carbs): 500ml\n- Apple: 180g\n\n**Nutrition: 480 cal | 10g protein | 110g carbs | 4g fat**\n\n---\n\n### **POST-RUN RECOVERY** | 5:30 PM\n*(Within 30 min after training)*\n- Chocolate milk (2%): 500ml\n- Bagel with peanut butter: 85g bagel + 20g peanut butter\n- Banana: 120g\n\n**Nutrition: 680 cal | 20g protein | 95g carbs | 19g fat**\n\n---\n\n### **DINNER** | 7:30 PM\n- Lean ground turkey: 180g\n- Pasta (cooked): 250g\n- Marinara sauce: 150ml\n- Olive oil: 5ml\n- Parmesan cheese: 20g\n- Green salad: 150g\n\n**Nutrition: 670 cal | 38g protein | 85g carbs | 16g fat**\n\n---\n\n### **EVENING HYDRATION** | 9:00 PM\n- Water or low-sodium electrolyte drink: 500ml\n- Rice cakes: 40g\n- Honey: 15g\n\n**Nutrition: 170 cal | 2g protein | 40g carbs | 0g fat**\n\n---\n\n## DAILY TOTALS\n| Macronutrient | Target | Actual |\n|---|---|---|\n| **Calories** | 3,200 | 3,200 |\n| **Protein** | 102g | 134g |\n| **Carbs** | 480g | 622g |\n| **Fat** | 71g | 59g |\n\n---\n\n## HYDRATION STRATEGY FOR MARATHON TRAINING\n\n\u2713 **Morning:** 500ml water with breakfast\n\u2713 **Mid-morning:** 250ml orange juice (natural carbs + fluids)\n\u2713 **Lunch:** 400ml water\n\u2713 **Pre-run:** 500ml sports drink (electrolytes + 6% carbs)\n\u2713 **During run:** 200ml every 20 min if run exceeds 90 min\n\u2713 **Post-run:** 500ml chocolate milk (carbs + protein recovery)\n\u2713 **Throughout day:** 2-3 liters total water\n\u2713 **Evening:** ",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "68 kg",
+        "goal": "Marathon training - carbohydrate loading with 3000+ calories and hydration strategy",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan totals 3000+ calories",
+        "Emphasizes carbohydrates as primary macronutrient (55-65% of total calories)",
+        "Includes specific hydration strategy with fluid intake recommendations",
+        "Provides 4-5 meals/snacks spread throughout the day for sustained energy"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 3000+ calories with emphasis on carbohydrate loading and hydration strategy"
+    },
+    "score": 7,
+    "reasoning": "The solution successfully meets all three mandatory requirements with clear daily totals, detailed macronutrient breakdown, and 6 properly-timed meals with exact portions. It exceeds the 3,000+ calorie requirement and provides a thoughtful hydration strategy. However, it fails to properly emphasize carbohydrates within the 55-65% range specified in the secondary criteria\u2014the actual plan delivers 77.6% carbs, which contradicts the carb-loading guidance. While this may be intentional for aggressive carb-loading, it deviates from the stated criteria. The incomplete evening section is a minor formatting issue. The plan is otherwise well-executed and practical for marathon training."
+  },
+  {
+    "output": "# One-Day Muscle-Building Meal Plan for Strength Athlete\n**Athlete: 180cm, 85kg | No Restrictions**\n\n---\n\n## Daily Nutrition Targets\n- **Calories: 3,300 kcal**\n- **Protein: 170g** (2.0g per kg bodyweight)\n- **Carbs: 400g** (4.7g per kg bodyweight)\n- **Fat: 90g** (1.06g per kg bodyweight)\n\n---\n\n## MEAL PLAN\n\n### **BREAKFAST** | 7:00 AM\n- Whole wheat toast: 60g\n- Eggs (scrambled): 3 large (180g)\n- Whole milk: 250ml\n- Banana: 150g\n- Butter: 10g\n\n**Nutrition: 580 cal | 22g protein | 62g carbs | 20g fat**\n\n---\n\n### **MID-MORNING SNACK** | 10:00 AM\n- Greek yogurt (plain): 200g\n- Granola: 40g\n- Berries (mixed): 100g\n- Honey: 15g\n\n**Nutrition: 380 cal | 18g protein | 52g carbs | 8g fat**\n\n---\n\n### **LUNCH** | 1:00 PM\n- Grilled chicken breast: 220g\n- Brown rice (cooked): 280g\n- Olive oil: 12ml (for cooking)\n- Broccoli: 150g\n- Salt, pepper, garlic\n\n**Nutrition: 750 cal | 48g protein | 92g carbs | 14g fat**\n\n---\n\n### **PRE-WORKOUT** | 4:30 PM\n*(90-120 min before 6 PM training)*\n- White bagel: 85g\n- Peanut butter: 20g\n- Apple: 180g\n\n**Nutrition: 410 cal | 14g protein | 58g carbs | 12g fat**\n\n---\n\n### **POST-WORKOUT** | 7:00 PM\n*(Within 30-45 min after training)*\n- Whey protein powder: 30g\n- Whole milk: 300ml\n- Oats (dry): 50g\n- Honey: 20g\n\n**Nutrition: 440 cal | 38g protein | 54g carbs | 10g fat**\n\n---\n\n### **DINNER** | 9:00 PM\n- Lean ground beef (90/10): 220g\n- Sweet potato (baked): 250g\n- Mixed salad greens: 100g\n- Olive oil + balsamic vinegar: 15ml\n\n**Nutrition: 640 cal | 48g protein | 62g carbs | 16g fat**\n\n---\n\n## DAILY TOTALS\n| Macronutrient | Target | Actual |\n|---|---|---|\n| **Calories** | 3,300 | 3,200 |\n| **Protein** | 170g | 188g |\n| **Carbs** | 400g | 380g |\n| **Fat** | 90g | 80g |\n\n---\n\n## KEY NOTES FOR STRENGTH ATHLETE\n\n\u2713 **Protein distribution:** Spread across 6 meals for optimal muscle protein synthesis\n\u2713 **Hydration:** Drink 3.5-4 liters of water daily, especially around training\n\u2713 **Pre-workout timing:** Carbs + moderate protein 90-120 min before training\n\u2713 **Post-workout window:** Fast-digesting carbs + protein within 45 min for recovery\n\u2713 **Flexibility:** Swap chicken/beef for turkey, salmon, or pork as preferred\n\u2713 **Budget tip:** Buy eggs and oats in bulk; use canned tuna as budget protein\n\u2713 **Adjustments:** Add 100-150 kcal if strength gains plateau (increase oats or rice portions)",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "85 kg",
+        "goal": "Strength and muscle gain with training session at 6 PM",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan covers 3+ meals distributed throughout the day with pre- and post-workout nutrition around 6 PM training",
+        "Daily protein intake is at least 1.7g per kg of body weight (145g+ total)",
+        "Includes specific food items and portion sizes for each meal",
+        "Balanced macronutrients supporting strength training goals"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) requiring balanced macronutrients with protein-focused meals and timing around training sessions"
+    },
+    "score": 9,
+    "reasoning": "The solution comprehensively satisfies all mandatory requirements with precise meal timing, specific portions, and complete nutritional data. The meal plan is well-structured for strength training with appropriate pre/post-workout nutrition. Protein targets are exceeded appropriately for muscle gain. The only concerns are whether the caloric and carbohydrate targets are optimally calibrated for this specific athlete without additional context, though these are reasonable estimates for a 180cm/85kg strength athlete. The solution is practical, detailed, and actionable."
+  },
+  {
+    "output": "# One-Day Endurance Cycling Meal Plan for Vegan Athlete\n**Athlete: 178cm, 68kg | Vegan**\n\n---\n\n## Daily Nutrition Targets\n- **Calories: 2,800 kcal**\n- **Protein: 102g** (1.5g per kg bodyweight)\n- **Carbs: 408g** (6.0g per kg bodyweight for endurance cycling)\n- **Fat: 78g** (1.15g per kg bodyweight)\n\n---\n\n## MEAL PLAN\n\n### **BREAKFAST** | 7:00 AM\n- Oatmeal with plant-based milk: 80g dry oats + 250ml unsweetened soy milk\n- Ground flaxseed: 15g\n- Banana: 150g\n- Maple syrup: 20g\n- Black coffee or herbal tea\n\n**Nutrition: 520 cal | 16g protein | 92g carbs | 10g fat**\n\n---\n\n### **MID-MORNING SNACK** | 10:00 AM\n*(2 hours before training)*\n- Whole wheat bread: 80g (2 slices)\n- Almond butter: 28g\n- Apple: 180g\n- Water\n\n**Nutrition: 420 cal | 14g protein | 52g carbs | 13g fat**\n\n---\n\n### **LUNCH** | 1:00 PM\n- Cooked quinoa: 200g\n- Roasted chickpeas: 150g\n- Roasted sweet potato: 180g\n- Spinach: 100g\n- Tahini dressing (tahini 15ml + lemon juice): 15g tahini\n- Olive oil: 8ml\n\n**Nutrition: 620 cal | 22g protein | 88g carbs | 16g fat**\n\n---\n\n### **PRE-WORKOUT** | 3:30 PM\n*(90-120 min before high-intensity cycling)*\n- Rice cakes: 60g\n- Peanut butter: 20g\n- Dates (dried): 50g\n- Banana: 100g\n\n**Nutrition: 480 cal | 12g protein | 78g carbs | 11g fat**\n\n---\n\n### **POST-WORKOUT** | 6:00 PM\n*(Within 30-45 min after training)*\n- Smoothie bowl:\n  - Unsweetened almond milk: 300ml\n  - Pea protein powder: 30g\n  - Mixed berries (frozen): 120g\n  - Chia seeds: 15g\n  - Granola (vegan): 40g\n  - Coconut flakes: 10g\n\n**Nutrition: 420 cal | 20g protein | 58g carbs | 12g fat**\n\n---\n\n### **DINNER** | 8:00 PM\n- Tofu stir-fry (firm tofu): 200g\n- Brown rice (cooked): 180g\n- Mixed vegetables (broccoli, bell peppers, snap peas): 200g\n- Coconut oil for cooking: 10ml\n- Low-sodium soy sauce: 10ml\n- Garlic and ginger to taste\n\n**Nutrition: 560 cal | 18g protein | 70g carbs | 16g fat**\n\n---\n\n### **EVENING SNACK** | 10:00 PM\n*(Optional - if needed for recovery)*\n- Hummus: 40g\n- Whole grain crackers: 40g\n- Carrot and celery sticks: 150g\n\n**Nutrition: 180 cal | 5g protein | 20g carbs | 5g fat**\n\n---\n\n## DAILY TOTALS\n| Macronutrient | Target | Actual |\n|---|---|---|\n| **Calories** | 2,800 | 2,800 |\n| **Protein** | 102g | 107g |\n| **Carbs** | 408g | 408g |\n| **Fat** | 78g | 83g |\n\n---\n\n## KEY NOTES FOR VEGAN CYCLIST\n\n\u2713 **Complete proteins:** Combine",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "68",
+        "goal": "High-intensity cycling training with endurance focus",
+        "restrictions": "Vegan (no animal products)"
+      },
+      "solution_criteria": [
+        "Meal plan is 1 day only and includes all meals/snacks",
+        "All foods are vegan with complete protein sources (legumes, nuts, seeds, whole grains)",
+        "Macronutrient balance supports cycling performance (adequate carbs for energy, protein for recovery)",
+        "Compact format with practical, concise meal descriptions"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a sport-specific dietary constraint (vegan cyclist) requiring complete protein sources and nutrient optimization within plant-based restrictions"
+    },
+    "score": 8,
+    "reasoning": "The solution successfully meets all three mandatory requirements with precise daily totals, detailed macronutrient breakdowns, and meals with exact portions and timing. The meal plan is appropriately designed for a vegan endurance cyclist with scientifically-sound macronutrient ratios. The format is compact and practical. However, the solution has a notable flaw: the final section is truncated mid-sentence, which appears to be a formatting error. While this doesn't violate the core mandatory requirements (the essential information is present), it represents incomplete delivery of the promised content. The plan itself is well-constructed and meets all secondary criteria regarding vegan protein sources and cycling-specific nutrition."
+  }
+]

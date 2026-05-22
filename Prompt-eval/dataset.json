@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Marathon training - carbohydrate loading with 3000+ calories and hydration strategy",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan totals 3000+ calories",
+      "Emphasizes carbohydrates as primary macronutrient (55-65% of total calories)",
+      "Includes specific hydration strategy with fluid intake recommendations",
+      "Provides 4-5 meals/snacks spread throughout the day for sustained energy"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 3000+ calories with emphasis on carbohydrate loading and hydration strategy"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "85 kg",
+      "goal": "Strength and muscle gain with training session at 6 PM",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers 3+ meals distributed throughout the day with pre- and post-workout nutrition around 6 PM training",
+      "Daily protein intake is at least 1.7g per kg of body weight (145g+ total)",
+      "Includes specific food items and portion sizes for each meal",
+      "Balanced macronutrients supporting strength training goals"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) requiring balanced macronutrients with protein-focused meals and timing around training sessions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "68",
+      "goal": "High-intensity cycling training with endurance focus",
+      "restrictions": "Vegan (no animal products)"
+    },
+    "solution_criteria": [
+      "Meal plan is 1 day only and includes all meals/snacks",
+      "All foods are vegan with complete protein sources (legumes, nuts, seeds, whole grains)",
+      "Macronutrient balance supports cycling performance (adequate carbs for energy, protein for recovery)",
+      "Compact format with practical, concise meal descriptions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific dietary constraint (vegan cyclist) requiring complete protein sources and nutrient optimization within plant-based restrictions"
+  }
+]
